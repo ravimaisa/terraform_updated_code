@@ -1,15 +1,12 @@
 provider "aws" {
-    region = "us-east-1"
+    region = "var.aws_region"
 }
 
 resource "aws_instance" "frontend"{
-    ami = "ami-09c813fb71547fc4f"
-   instance_type = "t2.micro"
+    ami = "var.instance_ami"
+   instance_type = "var.instance_type"
 
    tags = {
     name = "terraform-ec2"
    }
 }
-
-
-++++++++++
